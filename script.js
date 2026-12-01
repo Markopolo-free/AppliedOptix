@@ -16,6 +16,16 @@ navigation.addEventListener('click', (event) => {
   }
 });
 
+const demoDialog = document.querySelector('#demo-dialog');
+if (typeof demoDialog.showModal === 'function') {
+  document.querySelectorAll('[data-demo-open]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      demoDialog.showModal();
+    });
+  });
+}
+
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 const revealItems = document.querySelectorAll('[data-reveal]');

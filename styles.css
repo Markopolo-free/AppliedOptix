@@ -51,6 +51,15 @@ img { display: block; width: 100%; }
 .button-outline:hover { border-color: rgba(117,144,255,.56); }
 .header-cta { justify-self: end; min-height: 40px; }
 .menu-toggle { display: none; }
+.demo-dialog { position: fixed; width: min(460px, calc(100% - 32px)); max-height: calc(100% - 32px); padding: 38px; overflow-y: auto; border: 1px solid rgba(117,144,255,.35); border-radius: 9px; background: #101638; color: var(--text); box-shadow: 0 24px 80px rgba(0,0,0,.5); }
+.demo-dialog::backdrop { background: rgba(3,5,24,.8); }
+.demo-dialog h2 { margin-bottom: 12px; font-size: clamp(28px, 5vw, 36px); line-height: 1.1; }
+.demo-dialog > p:not(.eyebrow) { color: var(--muted); font-size: 14px; line-height: 1.7; }
+.demo-dialog-close { position: absolute; top: 16px; right: 16px; }
+.demo-dialog-close button { width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 5px; background: transparent; color: var(--text); font-size: 24px; cursor: pointer; }
+.demo-dialog-close button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.demo-email { margin: 20px 0 0; overflow-wrap: anywhere; }
+.demo-email a { color: var(--cyan); text-decoration: underline; }
 
 .hero { position: relative; display: grid; grid-template-columns: .98fr 1.02fr; align-items: center; gap: clamp(40px, 6vw, 90px); min-height: min(700px, calc(100svh - 66px)); padding: 66px clamp(20px, 6vw, 92px) 100px; overflow: hidden; isolation: isolate; }
 .hero::before { position: absolute; z-index: -1; inset: 0; content: ""; opacity: .5; background-image: linear-gradient(rgba(63,100,195,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(63,100,195,.08) 1px, transparent 1px), radial-gradient(ellipse at 78% 48%, rgba(34,80,178,.23), transparent 52%), radial-gradient(ellipse at 16% 80%, rgba(255,86,61,.09), transparent 42%); background-size: 48px 48px, 48px 48px, auto, auto; mask-image: linear-gradient(90deg, transparent, #000 20%, #000); }
